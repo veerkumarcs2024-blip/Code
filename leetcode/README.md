@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0119-pascals-triangle-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0153-find-minimum-in-rotated-sorted-array) |
+| [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0162-find-peak-element) |
 | [0179-largest-number](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0179-largest-number) |
 | [0268-missing-number](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0268-missing-number) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0153-find-minimum-in-rotated-sorted-array) |
+| [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0268-missing-number) |
 | [0410-split-array-largest-sum](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0410-split-array-largest-sum) |
