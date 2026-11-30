@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0075-sort-colors) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0119-pascals-triangle-ii) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0074-search-a-2d-matrix) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0268-missing-number) |
