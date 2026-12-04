@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0035-search-insert-position) |
+| [0047-permutations-ii](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0054-spiral-matrix) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0016-3sum-closest) |
+| [0047-permutations-ii](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0047-permutations-ii) |
 | [0075-sort-colors](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0148-sort-list) |
@@ -256,4 +258,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0148-sort-list) |
+## Backtracking
+|  |
+| ------- |
+| [0047-permutations-ii](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0047-permutations-ii) |
 <!---LeetCode Topics End-->
