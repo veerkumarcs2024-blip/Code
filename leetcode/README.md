@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0162-find-peak-element) |
 | [0179-largest-number](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0179-largest-number) |
+| [0217-contains-duplicate](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0268-missing-number) |
 | [0410-split-array-largest-sum](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0410-split-array-largest-sum) |
 | [0498-diagonal-traverse](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0498-diagonal-traverse) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0073-set-matrix-zeroes) |
+| [0217-contains-duplicate](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0268-missing-number) |
 | [0383-ransom-note](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0451-sort-characters-by-frequency) |
@@ -168,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0148-sort-list) |
 | [0179-largest-number](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0179-largest-number) |
+| [0217-contains-duplicate](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0451-sort-characters-by-frequency) |
 | [1539-diagonal-traverse-ii](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/1539-diagonal-traverse-ii) |
