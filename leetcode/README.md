@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0004-median-of-two-sorted-arrays) |
 | [0016-3sum-closest](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0027-remove-element) |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0148-sort-list) |
 ## Sorting
@@ -191,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0035-search-insert-position) |
