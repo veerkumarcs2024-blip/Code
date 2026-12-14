@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0005-longest-palindromic-substring) |
+| [0032-longest-valid-parentheses](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0119-pascals-triangle-ii) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0032-longest-valid-parentheses](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0032-longest-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0125-valid-palindrome) |
 | [0179-largest-number](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0179-largest-number) |
@@ -236,11 +238,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0032-longest-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0094-binary-tree-inorder-traversal) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0032-longest-valid-parentheses) |
 ## Tree
 |  |
 | ------- |
