@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0073-set-matrix-zeroes) |
 | [0217-contains-duplicate](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0268-missing-number) |
 | [0383-ransom-note](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0451-sort-characters-by-frequency) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0125-valid-palindrome) |
 | [0179-largest-number](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0179-largest-number) |
+| [0242-valid-anagram](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0383-ransom-note) |
 | [0415-add-strings](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0415-add-strings) |
 | [0443-string-compression](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0443-string-compression) |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0148-sort-list) |
 | [0179-largest-number](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0451-sort-characters-by-frequency) |
 | [1539-diagonal-traverse-ii](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/1539-diagonal-traverse-ii) |
