@@ -1,7 +1,7 @@
 {
   "codingninjas": {
-    "solved": 1,
-    "easy": 1,
+    "solved": 2,
+    "easy": 2,
     "medium": 0,
     "hard": 0,
     "unknown": 0,
@@ -12,6 +12,13 @@
         "language": "Java",
         "submissionId": 296601853,
         "date": "2026-12-18T09:13:18.117Z"
+      },
+      "sort-0-1-2_631055": {
+        "difficulty": "Easy",
+        "category": "easy",
+        "language": "Java",
+        "submissionId": 296601962,
+        "date": "2026-12-18T09:15:35.363Z"
       }
     }
   }
