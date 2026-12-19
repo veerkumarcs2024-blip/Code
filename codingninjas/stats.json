@@ -1,8 +1,8 @@
 {
   "codingninjas": {
-    "solved": 3,
+    "solved": 4,
     "easy": 2,
-    "medium": 1,
+    "medium": 2,
     "hard": 0,
     "unknown": 0,
     "shas": {
@@ -26,6 +26,13 @@
         "language": "Java",
         "submissionId": 296679221,
         "date": "2026-12-19T13:30:53.157Z"
+      },
+      "find-four-elements-that-sums-to-a-given-value_983605": {
+        "difficulty": "Medium",
+        "category": "medium",
+        "language": "Java",
+        "submissionId": 296681134,
+        "date": "2026-12-19T14:00:43.054Z"
       }
     }
   }
