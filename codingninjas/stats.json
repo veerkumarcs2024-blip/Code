@@ -1,9 +1,9 @@
 {
   "codingninjas": {
-    "solved": 4,
+    "solved": 5,
     "easy": 2,
     "medium": 2,
-    "hard": 0,
+    "hard": 1,
     "unknown": 0,
     "shas": {
       "search-in-a-2d-matrix_980531": {
@@ -33,6 +33,13 @@
         "language": "Java",
         "submissionId": 296681134,
         "date": "2026-12-19T14:00:43.054Z"
+      },
+      "median-of-two-sorted-arrays_985294": {
+        "difficulty": "Hard",
+        "category": "hard",
+        "language": "Java",
+        "submissionId": 296732855,
+        "date": "2026-12-20T12:40:33.437Z"
       }
     }
   }
