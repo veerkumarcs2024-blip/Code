@@ -1,7 +1,7 @@
 {
   "codingninjas": {
-    "solved": 5,
-    "easy": 2,
+    "solved": 6,
+    "easy": 3,
     "medium": 2,
     "hard": 1,
     "unknown": 0,
@@ -40,6 +40,13 @@
         "language": "Java",
         "submissionId": 296732855,
         "date": "2026-12-20T12:40:33.437Z"
+      },
+      "find-duplicate-in-array_1112602": {
+        "difficulty": "Easy",
+        "category": "easy",
+        "language": "Java",
+        "submissionId": 296804029,
+        "date": "2026-12-21T13:41:22.793Z"
       }
     }
   }
