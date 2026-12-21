@@ -1,8 +1,8 @@
 {
   "codingninjas": {
-    "solved": 6,
+    "solved": 7,
     "easy": 3,
-    "medium": 2,
+    "medium": 3,
     "hard": 1,
     "unknown": 0,
     "shas": {
@@ -47,6 +47,13 @@
         "language": "Java",
         "submissionId": 296804029,
         "date": "2026-12-21T13:41:22.793Z"
+      },
+      "longest-consecutive-sequence_759408": {
+        "difficulty": "Medium",
+        "category": "medium",
+        "language": "Java",
+        "submissionId": 296804813,
+        "date": "2026-12-21T13:57:22.844Z"
       }
     }
   }
