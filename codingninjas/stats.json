@@ -1,8 +1,8 @@
 {
   "codingninjas": {
-    "solved": 8,
+    "solved": 9,
     "easy": 3,
-    "medium": 3,
+    "medium": 4,
     "hard": 2,
     "unknown": 0,
     "shas": {
@@ -61,6 +61,13 @@
         "language": "Java",
         "submissionId": 296867190,
         "date": "2026-12-22T13:20:26.927Z"
+      },
+      "matrix-median_873378": {
+        "difficulty": "Medium",
+        "category": "medium",
+        "language": "Java",
+        "submissionId": 296928254,
+        "date": "2026-12-23T09:55:40.843Z"
       }
     }
   }
