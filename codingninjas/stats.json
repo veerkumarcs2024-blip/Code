@@ -1,8 +1,8 @@
 {
   "codingninjas": {
-    "solved": 10,
+    "solved": 11,
     "easy": 4,
-    "medium": 4,
+    "medium": 5,
     "hard": 2,
     "unknown": 0,
     "shas": {
@@ -75,6 +75,13 @@
         "language": "Java",
         "submissionId": 296984717,
         "date": "2026-12-24T07:09:53.460Z"
+      },
+      "triplets-with-given-sum_893028": {
+        "difficulty": "Medium",
+        "category": "medium",
+        "language": "Java",
+        "submissionId": 297056143,
+        "date": "2026-12-25T13:00:43.147Z"
       }
     }
   }
