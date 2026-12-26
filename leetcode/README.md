@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0179-largest-number) |
 | [0209-minimum-size-subarray-sum](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0268-missing-number) |
 | [0410-split-array-largest-sum](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0410-split-array-largest-sum) |
 | [0498-diagonal-traverse](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0498-diagonal-traverse) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0073-set-matrix-zeroes) |
 | [0217-contains-duplicate](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0268-missing-number) |
 | [0383-ransom-note](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0383-ransom-note) |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0209-minimum-size-subarray-sum) |
+| [0219-contains-duplicate-ii](https://github.com/veerkumarcs2024-blip/Code/tree/master/LeetCode/0219-contains-duplicate-ii) |
 ## Two Pointers
 |  |
 | ------- |
