@@ -1,7 +1,7 @@
 {
   "codingninjas": {
-    "solved": 11,
-    "easy": 4,
+    "solved": 12,
+    "easy": 5,
     "medium": 5,
     "hard": 2,
     "unknown": 0,
@@ -82,6 +82,13 @@
         "language": "Java",
         "submissionId": 297056143,
         "date": "2026-12-25T13:00:43.147Z"
+      },
+      "modular-exponentiation_1082146": {
+        "difficulty": "Easy",
+        "category": "easy",
+        "language": "Java",
+        "submissionId": 297104685,
+        "date": "2026-12-26T11:08:57.154Z"
       }
     }
   }
