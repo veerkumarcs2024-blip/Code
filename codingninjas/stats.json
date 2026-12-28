@@ -1,7 +1,7 @@
 {
   "codingninjas": {
-    "solved": 13,
-    "easy": 6,
+    "solved": 14,
+    "easy": 7,
     "medium": 5,
     "hard": 2,
     "unknown": 0,
@@ -96,6 +96,13 @@
         "language": "Java",
         "submissionId": 297157162,
         "date": "2026-12-27T10:46:08.851Z"
+      },
+      "pascal-s-triangle_1089580": {
+        "difficulty": "Easy",
+        "category": "easy",
+        "language": "Java",
+        "submissionId": 297200257,
+        "date": "2026-12-28T05:35:41.951Z"
       }
     }
   }
