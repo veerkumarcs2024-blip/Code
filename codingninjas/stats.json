@@ -1,8 +1,8 @@
 {
   "codingninjas": {
-    "solved": 14,
+    "solved": 15,
     "easy": 7,
-    "medium": 5,
+    "medium": 6,
     "hard": 2,
     "unknown": 0,
     "shas": {
@@ -103,6 +103,13 @@
         "language": "Java",
         "submissionId": 297200257,
         "date": "2026-12-28T05:35:41.951Z"
+      },
+      "missing-and-repeating-numbers_873366": {
+        "difficulty": "Medium",
+        "category": "medium",
+        "language": "Java",
+        "submissionId": 297397617,
+        "date": "2026-12-31T12:58:55.827Z"
       }
     }
   }
