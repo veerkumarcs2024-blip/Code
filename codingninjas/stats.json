@@ -1,8 +1,8 @@
 {
   "codingninjas": {
-    "solved": 15,
+    "solved": 16,
     "easy": 7,
-    "medium": 6,
+    "medium": 7,
     "hard": 2,
     "unknown": 0,
     "shas": {
@@ -110,6 +110,13 @@
         "language": "Java",
         "submissionId": 297397617,
         "date": "2026-12-31T12:58:55.827Z"
+      },
+      "total-unique-paths_1081470": {
+        "difficulty": "Medium",
+        "category": "medium",
+        "language": "Java",
+        "submissionId": 297480637,
+        "date": "2027-01-02T07:58:50.119Z"
       }
     }
   }
